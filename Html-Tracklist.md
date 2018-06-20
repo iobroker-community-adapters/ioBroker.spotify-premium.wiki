@@ -7,7 +7,7 @@ function refreshTrackList() {
 	var html = '<table>';
 
 	for (var i = 0; i < source.length; i++) {
-		html += '<tr onclick="vis.setValue(\'spotify-premium.0.playbackInfo.playlist.trackList\', ' + i +')">';
+		html += '<tr onclick="vis.setValue(\'spotify-premium.0.player.playlist.trackNo\', ' + i +')">';
 		html += '<td>';
 		if(current == i) html += '<b>';
 		html += source[i].artist;
